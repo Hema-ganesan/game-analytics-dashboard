@@ -1,0 +1,795 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0514.2217                               -->
+<workbook original-version='18.1' source-build='2025.2.0 (20252.25.0514.2217)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Sheet1 (Game_Analytics_India_Expanded)' inline='true' name='federated.1noa5fh0zazvqv1eqdj2x06b7o2t' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Game_Analytics_India_Expanded' name='excel-direct.0llj7zq0t8q88t135q4nd0w8ke6i'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/Hemapriya/Downloads/Game_Analytics_India_Expanded.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.0llj7zq0t8q88t135q4nd0w8ke6i' name='Sheet1' table='[Sheet1$]' type='table'>
+          <columns gridOrigin='A1:H1001:no:A1:H1001:0' header='yes' outcome='6'>
+            <column datatype='integer' name='User_ID' ordinal='0' />
+            <column datatype='integer' name='Age' ordinal='1' />
+            <column datatype='string' name='Gender' ordinal='2' />
+            <column datatype='string' name='Region' ordinal='3' />
+            <column datatype='string' name='Game_Name' ordinal='4' />
+            <column datatype='real' name='Game_Hours_per_Day' ordinal='5' />
+            <column datatype='real' name='Eye_Strength_Change(D)' ordinal='6' />
+            <column datatype='string' name='Vision_Complaints' ordinal='7' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:H1001:no:A1:H1001:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>User_ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[User_ID]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>User_ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Age</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Age]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Age</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Gender</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Gender]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Gender</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Region</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Game_Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Game_Name]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Game_Name</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Game_Hours_per_Day</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Game_Hours_per_Day]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Game_Hours_per_Day</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Eye_Strength_Change(D)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Eye_Strength_Change(D)]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Eye_Strength_Change(D)</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Vision_Complaints</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Vision_Complaints]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Vision_Complaints</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Vision Complaints %' datatype='real' name='[Calculation_903253224982212608]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT(IF[Vision_Complaints]=&quot;yes&quot; THEN 1 END)/COUNT([User_ID])' />
+      </column>
+      <column caption='Eye Strength Change(D)' datatype='real' name='[Eye_Strength_Change(D)]' role='measure' type='quantitative' />
+      <column caption='Game Hours per Day' datatype='real' name='[Game_Hours_per_Day]' role='dimension' type='quantitative' />
+      <column caption='Game Name' datatype='string' name='[Game_Name]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+      <column caption='User ID' datatype='integer' name='[User_ID]' role='dimension' type='ordinal' />
+      <column caption='Vision Complaints' datatype='string' name='[Vision_Complaints]' role='dimension' type='nominal' />
+      <column caption='Sheet1' datatype='table' name='[__tableau_internal_object_id__].[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]' role='measure' type='quantitative' />
+      <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Vision_Complaints]' derivation='None' name='[none:Vision_Complaints:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/HEMAPR~1/AppData/Local/Temp/TableauTemp/#TableauTemp_1lrmypl16uzsko1c31kn80bttb44.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='06/25/2025 02:57:51 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>User_ID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[User_ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>User_ID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1000</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Age</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Age</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>30</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Gender</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Region</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Game_Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Game_Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Game_Name</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Game_Hours_per_Day</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Game_Hours_per_Day]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Game_Hours_per_Day</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Sheet1</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>56</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Eye_Strength_Change(D)</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Eye_Strength_Change(D)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Eye_Strength_Change(D)</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Sheet1</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>197</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Vision_Complaints</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Vision_Complaints]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Vision_Complaints</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' rowDisplayCount='1000' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Gender:nk]' type='palette'>
+            <map to='#76b7b2'>
+              <bucket>&quot;Male&quot;</bucket>
+            </map>
+            <map to='#ff9da7'>
+              <bucket>&quot;Female&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Vision_Complaints:nk]' type='palette'>
+            <map to='#ff9da7'>
+              <bucket>&quot;Yes&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Sheet1' id='Sheet1_9E8490A839BC4BDB9F3CF2F7F8F518A6'>
+            <properties context=''>
+              <relation connection='excel-direct.0llj7zq0t8q88t135q4nd0w8ke6i' name='Sheet1' table='[Sheet1$]' type='table'>
+                <columns gridOrigin='A1:H1001:no:A1:H1001:0' header='yes' outcome='6'>
+                  <column datatype='integer' name='User_ID' ordinal='0' />
+                  <column datatype='integer' name='Age' ordinal='1' />
+                  <column datatype='string' name='Gender' ordinal='2' />
+                  <column datatype='string' name='Region' ordinal='3' />
+                  <column datatype='string' name='Game_Name' ordinal='4' />
+                  <column datatype='real' name='Game_Hours_per_Day' ordinal='5' />
+                  <column datatype='real' name='Eye_Strength_Change(D)' ordinal='6' />
+                  <column datatype='string' name='Vision_Complaints' ordinal='7' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 6'>
+      <table>
+        <view>
+          <datasources />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{BFA108ED-2FFE-4E0A-AEDA-A310FC23FDC6}' />
+    </worksheet>
+    <worksheet name='Total Users'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Game_Analytics_India_Expanded)' name='federated.1noa5fh0zazvqv1eqdj2x06b7o2t' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1noa5fh0zazvqv1eqdj2x06b7o2t'>
+            <column caption='User ID' datatype='integer' name='[User_ID]' role='dimension' type='ordinal' />
+            <column-instance column='[User_ID]' derivation='CountD' name='[ctd:User_ID:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='color' value='#e15759' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-family' scope='cols' value='Yu Gothic UI Semibold' />
+            <format attr='font-size' scope='cols' value='20' />
+            <format attr='font-weight' scope='cols' value='bold' />
+            <format attr='color' scope='cols' value='#e15759' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <text column='[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[ctd:User_ID:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1.8790607452392578' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{A17C1CA0-8A15-459F-9F04-884AF5C39763}' />
+    </worksheet>
+    <worksheet name='average game hours per day by gender'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Game_Analytics_India_Expanded)' name='federated.1noa5fh0zazvqv1eqdj2x06b7o2t' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1noa5fh0zazvqv1eqdj2x06b7o2t'>
+            <column caption='Game Hours per Day' datatype='real' name='[Game_Hours_per_Day]' role='dimension' type='quantitative' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Game_Hours_per_Day]' derivation='None' name='[none:Game_Hours_per_Day:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[none:Game_Hours_per_Day:qk]' scope='rows' value='average Game Hours per Day' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[none:Gender:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[none:Game_Hours_per_Day:qk]</rows>
+        <cols>([federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[none:Gender:nk] / [federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[none:Region:nk])</cols>
+      </table>
+      <simple-id uuid='{B333E652-1E9B-4AC9-BF56-8FE6ADDF54AB}' />
+    </worksheet>
+    <worksheet name='avg game time'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Game_Analytics_India_Expanded)' name='federated.1noa5fh0zazvqv1eqdj2x06b7o2t' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1noa5fh0zazvqv1eqdj2x06b7o2t'>
+            <column caption='Game Hours per Day' datatype='real' name='[Game_Hours_per_Day]' role='dimension' type='quantitative' />
+            <column-instance column='[Game_Hours_per_Day]' derivation='None' name='[none:Game_Hours_per_Day:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Game_Hours_per_Day]' derivation='None' name='[none:Game_Hours_per_Day:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[none:Game_Hours_per_Day:ok]'>
+            <groupfilter function='member' level='[none:Game_Hours_per_Day:ok]' member='6.0' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[none:Game_Hours_per_Day:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='color' value='#e15759' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <text column='[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[none:Game_Hours_per_Day:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1.9010497331619263' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{64698CB8-916B-443F-8019-D66C27C441CC}' />
+    </worksheet>
+    <worksheet name='eye strain by gender'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Game_Analytics_India_Expanded)' name='federated.1noa5fh0zazvqv1eqdj2x06b7o2t' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1noa5fh0zazvqv1eqdj2x06b7o2t'>
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column caption='User ID' datatype='integer' name='[User_ID]' role='dimension' type='ordinal' />
+            <column caption='Vision Complaints' datatype='string' name='[Vision_Complaints]' role='dimension' type='nominal' />
+            <column-instance column='[User_ID]' derivation='CountD' name='[ctd:User_ID:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Vision_Complaints]' derivation='None' name='[none:Vision_Complaints:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[none:Vision_Complaints:nk]'>
+            <groupfilter function='member' level='[none:Vision_Complaints:nk]' member='&quot;Yes&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[none:Vision_Complaints:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[none:Vision_Complaints:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#ff9da7' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[ctd:User_ID:qk]</rows>
+        <cols>[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[none:Gender:nk]</cols>
+      </table>
+      <simple-id uuid='{7963E45D-00D7-4CDE-A06D-88324224C203}' />
+    </worksheet>
+    <worksheet name='most played games by users'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Game_Analytics_India_Expanded)' name='federated.1noa5fh0zazvqv1eqdj2x06b7o2t' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1noa5fh0zazvqv1eqdj2x06b7o2t'>
+            <column caption='Game Name' datatype='string' name='[Game_Name]' role='dimension' type='nominal' />
+            <column caption='User ID' datatype='integer' name='[User_ID]' role='dimension' type='ordinal' />
+            <column-instance column='[User_ID]' derivation='CountD' name='[ctd:User_ID:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Game_Name]' derivation='None' name='[none:Game_Name:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[none:Game_Name:nk]</rows>
+        <cols>[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[ctd:User_ID:qk]</cols>
+      </table>
+      <simple-id uuid='{3DAAA5E1-7961-4E50-BF77-7E668C0C6121}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='860' maxwidth='650' minheight='560' minwidth='420' />
+      <zones />
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='3' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000' />
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{C89FAC4F-8DC3-4A60-BC1E-D82FAC6750D0}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='most played games by users'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{45FA43A5-FC27-49D5-84FC-638B0406D97A}' />
+    </window>
+    <window class='worksheet' name='average game hours per day by gender'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[none:Gender:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{265987B8-84BE-4698-81A1-B43BB1DF6401}' />
+    </window>
+    <window class='worksheet' name='eye strain by gender'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1noa5fh0zazvqv1eqdj2x06b7o2t].[none:Vision_Complaints:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A7C279D8-28ED-403B-A19B-5A295AB0509D}' />
+    </window>
+    <window class='worksheet' name='Total Users'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{ED02CD33-6B8A-4917-AF49-881136E8FC0C}' />
+    </window>
+    <window class='dashboard' name='Dashboard 1'>
+      <viewpoints />
+      <active id='-1' />
+      <simple-id uuid='{2A4F6140-E800-46A5-827B-8B4B44FC0CA6}' />
+    </window>
+    <window class='worksheet' name='avg game time'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{995077AE-C13A-4671-90F4-6DA6A222DD44}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Sheet 6'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{02BBF5B7-4527-427E-A00D-A8BD7D45257A}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Sheet 6' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAACFUlEQVR4nO3TMQEAIAzAMMC/5yFjRxMFfXpnZg5Eve0A2GQA0gxAmgFIMwBpBiDNAKQZ
+      gDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFI
+      MwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQD
+      kGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBp
+      BiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA
+      0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDN
+      AKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxA
+      mgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZ
+      gDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFI
+      MwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKR9Y+0F
+      fBUOM1sAAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
